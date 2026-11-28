@@ -6,7 +6,7 @@ O **Netfalloe** é um conceito de sistema operacional desenvolvido pela **Strang
 
 Acesse e experimente o projeto diretamente pelo navegador:
 **[https://netfalloe.ai.studio](https://netfalloe.ai.studio)**
-
+O Simulador no site tem mais funções do que a versão que está em assets, por conta de limitações, principalmente contra o roubo.
 ---
 
 ## 📄 Licença e Direitos Autorais
